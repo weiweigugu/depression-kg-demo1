@@ -1,0 +1,763 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>抑郁症知识图谱检索系统</title>
+  <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+  <style>
+    :root {
+      --bg: #f5f7fa;
+      --panel: #ffffff;
+      --line: #dcdfe6;
+      --text: #303133;
+      --sub: #606266;
+      --primary: #409eff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Microsoft YaHei", Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+    }
+    .topbar {
+      height: 52px;
+      background: #fff;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 14px;
+      font-size: 14px;
+    }
+    .topbar .title { font-weight: 700; }
+    .layout {
+      height: calc(100vh - 52px);
+      display: grid;
+      grid-template-columns: 330px 1fr 330px;
+      gap: 10px;
+      padding: 10px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+    .card-head {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--line);
+      font-weight: 600;
+      font-size: 14px;
+      background: #fafafa;
+    }
+    .card-body {
+      padding: 10px;
+      overflow: auto;
+      min-height: 0;
+      flex: 1;
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--text);
+      border-radius: 4px;
+      padding: 6px 10px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .tab-btn.active {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+    .row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .row.one { grid-template-columns: 1fr; }
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .field label {
+      font-size: 12px;
+      color: var(--sub);
+    }
+    input, select, button {
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 6px 8px;
+      font-size: 13px;
+      outline: none;
+    }
+    button { cursor: pointer; }
+    .btn-primary {
+      border-color: var(--primary);
+      color: #fff;
+      background: var(--primary);
+    }
+    .btn-row {
+      display: flex;
+      gap: 8px;
+      margin: 10px 0;
+      flex-wrap: wrap;
+    }
+    .stat {
+      background: #f8f9fc;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 8px;
+      font-size: 12px;
+      white-space: pre-wrap;
+      color: var(--sub);
+    }
+    .list {
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      margin-top: 8px;
+      max-height: 220px;
+      overflow: auto;
+    }
+    .list-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 6px 8px;
+      border-bottom: 1px solid #f0f0f0;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .list-item:last-child { border-bottom: 0; }
+    .list-item:hover { background: #f7faff; }
+    .query-panel {
+      border: 1px solid #ebeef5;
+      border-radius: 6px;
+      padding: 8px;
+      margin-bottom: 8px;
+      background: #fcfdff;
+    }
+    .query-panel.hidden { display: none; }
+    .query-panel .h {
+      font-size: 12px;
+      color: #909399;
+      margin-bottom: 6px;
+    }
+    .chips {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 6px;
+    }
+    .chip {
+      font-size: 12px;
+      border: 1px solid #d9ecff;
+      background: #ecf5ff;
+      color: #409eff;
+      border-radius: 12px;
+      padding: 2px 8px;
+      cursor: pointer;
+    }
+    #network {
+      width: 100%;
+      height: 100%;
+      background: #fff;
+    }
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+      font-size: 12px;
+      color: var(--sub);
+    }
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+      margin-right: 4px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+    th, td {
+      border: 1px solid #ebeef5;
+      padding: 6px;
+      text-align: left;
+      vertical-align: top;
+      word-break: break-all;
+    }
+    th { background: #fafafa; width: 88px; }
+    .muted { color: #909399; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="title">抑郁症知识图谱系统（只读检索版）</div>
+    <div class="muted">图谱总览 / 实体检索 / 关系检索 / 类型联合检索</div>
+  </div>
+
+  <div class="layout">
+    <div class="card">
+      <div class="card-head">检索控制台</div>
+      <div class="card-body">
+        <div class="tabs">
+          <button class="tab-btn active" data-tab="graph-overview">图谱总览</button>
+          <button class="tab-btn" data-tab="entity-search">实体检索</button>
+          <button class="tab-btn" data-tab="relation-search">关系检索</button>
+          <button class="tab-btn" data-tab="type-search">类型联合检索</button>
+          <button class="tab-btn" data-tab="network-analysis">网络分析</button>
+        </div>
+
+        <div id="panel-overview" class="query-panel">
+          <div class="h">图谱总览参数</div>
+          <div class="row one">
+            <div class="field">
+              <label>关键词（可空）</label>
+              <input id="overviewKeyword" value="抑郁" />
+            </div>
+          </div>
+          <div class="row one">
+            <div class="field">
+              <label>关系类型列表（逗号分隔，可空）</label>
+              <input id="overviewRelTypes" value="疾病症状,疾病病因,疾病治疗" />
+            </div>
+          </div>
+        </div>
+
+        <div id="panel-entity" class="query-panel hidden">
+          <div class="h">实体检索参数</div>
+          <div class="row">
+            <div class="field">
+              <label>实体名称</label>
+              <input id="entityKeyword" value="抑郁" />
+            </div>
+            <div class="field">
+              <label>实体类型（可空）</label>
+              <input id="entityCategory" value="疾病" />
+            </div>
+          </div>
+        </div>
+
+        <div id="panel-relation" class="query-panel hidden">
+          <div class="h">关系检索参数</div>
+          <div class="row">
+            <div class="field">
+              <label>关系起点名称</label>
+              <input id="relationStart" value="产后" />
+            </div>
+            <div class="field">
+              <label>关系终点名称</label>
+              <input id="relationEnd" value="情绪低落" />
+            </div>
+          </div>
+          <div class="row one">
+            <div class="field">
+              <label>关系类型（可空）</label>
+              <input id="relationType" value="疾病症状" />
+            </div>
+          </div>
+        </div>
+
+        <div id="panel-type" class="query-panel hidden">
+          <div class="h">类型联合检索参数</div>
+          <div class="row">
+            <div class="field">
+              <label>起点类型</label>
+              <input id="typeStartCategory" value="症状" />
+            </div>
+            <div class="field">
+              <label>终点类型</label>
+              <input id="typeEndCategory" value="疾病" />
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label>关系类型（可空）</label>
+              <input id="typeRelType" value="疾病症状" />
+            </div>
+            <div class="field">
+              <label>起点关键词（可空）</label>
+              <input id="typeStartKeyword" value="" />
+            </div>
+          </div>
+          <div class="row one">
+            <div class="field">
+              <label>终点关键词（可空）</label>
+              <input id="typeEndKeyword" value="" />
+            </div>
+          </div>
+        </div>
+
+        <div id="panel-network" class="query-panel hidden">
+          <div class="h">网络分析参数（路径分析 / 中心多度探寻）</div>
+          <div class="row">
+            <div class="field">
+              <label>分析类型</label>
+              <select id="analysisMode">
+                <option value="path">路径分析</option>
+                <option value="center">中心多度探寻</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>路径模式（路径分析）</label>
+              <select id="pathMode">
+                <option value="shortest">最短路径</option>
+                <option value="all_paths">全路径(有界)</option>
+              </select>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label>起点（路径分析）</label>
+              <input id="analysisStart" value="产后抑郁症" />
+            </div>
+            <div class="field">
+              <label>终点（路径分析）</label>
+              <input id="analysisEnd" value="情绪低落" />
+            </div>
+          </div>
+          <div class="row one">
+            <div class="field">
+              <label>中心实体（中心多度探寻）</label>
+              <input id="analysisCenter" value="产后抑郁症" />
+            </div>
+          </div>
+          <div class="row one">
+            <div class="field">
+              <label>参与分析的关系（逗号分隔，可空）</label>
+              <input id="analysisRelTypes" value="疾病症状,疾病病因,疾病治疗" />
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label>查询上限 limit</label>
+            <input id="limit" type="number" min="1" max="2000" value="120" />
+          </div>
+          <div class="field">
+            <label>节点展开 max_hops</label>
+            <input id="expandHops" type="number" min="1" max="3" value="1" />
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button id="runBtn" class="btn-primary">执行查询</button>
+          <button id="expandBtn">按选中节点展开</button>
+          <button id="fitBtn">重置视图</button>
+          <button id="clearBtn">清空图谱</button>
+        </div>
+
+        <div id="status" class="stat">待执行</div>
+
+        <div class="card-head" style="margin:10px -10px 0;">实体类型统计（只读）</div>
+        <div id="entityTypeList" class="list"></div>
+        <div class="chips" id="entityTypeChips"></div>
+
+        <div class="card-head" style="margin:10px -10px 0;">关系类型统计（只读）</div>
+        <div id="relationTypeList" class="list"></div>
+        <div class="chips" id="relationTypeChips"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head">图谱可视化</div>
+      <div class="card-body" style="padding:0;">
+        <div id="network"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head">实例详情（只读）</div>
+      <div class="card-body">
+        <div class="muted">点击图上的节点或边查看属性</div>
+        <table id="detailTable" style="margin-top:8px;">
+          <tbody>
+            <tr><th>类型</th><td>未选择</td></tr>
+            <tr><th>ID</th><td>-</td></tr>
+            <tr><th>名称/关系</th><td>-</td></tr>
+            <tr><th>分类</th><td>-</td></tr>
+            <tr><th>补充</th><td>-</td></tr>
+          </tbody>
+        </table>
+
+        <div class="legend">
+          <span><i class="dot" style="background:#e74c3c"></i>疾病</span>
+          <span><i class="dot" style="background:#f39c12"></i>症状</span>
+          <span><i class="dot" style="background:#9b59b6"></i>病因</span>
+          <span><i class="dot" style="background:#27ae60"></i>治疗方法</span>
+          <span><i class="dot" style="background:#16a085"></i>检查方法</span>
+          <span><i class="dot" style="background:#2980b9"></i>发病人群</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const queryTabs = document.querySelectorAll('.tab-btn');
+    let activeTab = 'graph-overview';
+    let selectedNodeId = '';
+
+    const overviewKeywordEl = document.getElementById('overviewKeyword');
+    const overviewRelTypesEl = document.getElementById('overviewRelTypes');
+    const entityKeywordEl = document.getElementById('entityKeyword');
+    const entityCategoryEl = document.getElementById('entityCategory');
+    const relationStartEl = document.getElementById('relationStart');
+    const relationEndEl = document.getElementById('relationEnd');
+    const relationTypeEl = document.getElementById('relationType');
+    const typeStartCategoryEl = document.getElementById('typeStartCategory');
+    const typeEndCategoryEl = document.getElementById('typeEndCategory');
+    const typeRelTypeEl = document.getElementById('typeRelType');
+    const typeStartKeywordEl = document.getElementById('typeStartKeyword');
+    const typeEndKeywordEl = document.getElementById('typeEndKeyword');
+    const analysisModeEl = document.getElementById('analysisMode');
+    const pathModeEl = document.getElementById('pathMode');
+    const analysisStartEl = document.getElementById('analysisStart');
+    const analysisEndEl = document.getElementById('analysisEnd');
+    const analysisCenterEl = document.getElementById('analysisCenter');
+    const analysisRelTypesEl = document.getElementById('analysisRelTypes');
+    const limitEl = document.getElementById('limit');
+    const expandHopsEl = document.getElementById('expandHops');
+    const statusEl = document.getElementById('status');
+
+    const nodesDS = new vis.DataSet([]);
+    const edgesDS = new vis.DataSet([]);
+    const network = new vis.Network(
+      document.getElementById('network'),
+      { nodes: nodesDS, edges: edgesDS },
+      {
+        interaction: { hover: true, multiselect: false },
+        physics: { stabilization: false },
+        nodes: { shape: 'dot', size: 14, font: { size: 12 } },
+        edges: {
+          arrows: { to: { enabled: true, scaleFactor: 0.45 } },
+          smooth: true,
+          font: { align: 'middle', size: 10 }
+        }
+      }
+    );
+
+    const rawNodeMap = new Map();
+    const rawEdgeMap = new Map();
+
+    function setStatus(msg) {
+      statusEl.textContent = msg;
+    }
+
+    function categoryColor(cat) {
+      const map = {
+        '疾病': '#e74c3c',
+        '症状': '#f39c12',
+        '病因': '#9b59b6',
+        '治疗方法': '#27ae60',
+        '检查方法': '#16a085',
+        '并发症': '#c0392b',
+        '发病人群': '#2980b9',
+        '预防方法': '#2ecc71',
+        '护理方法': '#1abc9c'
+      };
+      return map[cat] || '#7f8c8d';
+    }
+
+    function updateDetail(type, a, b, c, d) {
+      const tbody = document.querySelector('#detailTable tbody');
+      tbody.innerHTML = `
+        <tr><th>类型</th><td>${type || '-'}</td></tr>
+        <tr><th>ID</th><td>${a || '-'}</td></tr>
+        <tr><th>名称/关系</th><td>${b || '-'}</td></tr>
+        <tr><th>分类</th><td>${c || '-'}</td></tr>
+        <tr><th>补充</th><td>${d || '-'}</td></tr>
+      `;
+    }
+
+    function mergeGraph(graph) {
+      const nodes = graph?.nodes || [];
+      const edges = graph?.edges || [];
+      nodes.forEach(n => {
+        rawNodeMap.set(n.id, n);
+        nodesDS.update({
+          id: n.id,
+          label: n.name,
+          title: `${n.name}\n${n.category || ''}\n${n.id}`,
+          color: { background: categoryColor(n.category) }
+        });
+      });
+      edges.forEach(e => {
+        const id = `${e.source}|${e.type}|${e.target}`;
+        rawEdgeMap.set(id, e);
+        edgesDS.update({
+          id,
+          from: e.source,
+          to: e.target,
+          label: e.type,
+          title: `关系: ${e.type}\n权重: ${e.weight || 1}`,
+          width: 1.2
+        });
+      });
+    }
+
+    function clearGraph() {
+      nodesDS.clear();
+      edgesDS.clear();
+      rawNodeMap.clear();
+      rawEdgeMap.clear();
+      selectedNodeId = '';
+      updateDetail('未选择', '-', '-', '-', '-');
+      setStatus('已清空图谱。');
+    }
+
+    async function callApi(path, params) {
+      const q = new URLSearchParams(params);
+      const res = await fetch(`${path}?${q.toString()}`);
+      const data = await res.json();
+      if (!res.ok || data.ok === false) {
+        throw new Error(data?.error?.message || JSON.stringify(data));
+      }
+      return data;
+    }
+
+    function currentQuery() {
+      const limit = Number(limitEl.value || 120);
+      if (activeTab === 'graph-overview') {
+        return {
+          path: '/api/graph-overview',
+          params: {
+            keyword: overviewKeywordEl.value || '',
+            rel_types: overviewRelTypesEl.value || '',
+            limit
+          }
+        };
+      }
+      if (activeTab === 'entity-search') {
+        return {
+          path: '/api/entity-search',
+          params: {
+            keyword: entityKeywordEl.value || '',
+            category: entityCategoryEl.value || '',
+            limit
+          }
+        };
+      }
+      if (activeTab === 'relation-search') {
+        return {
+          path: '/api/relation-search',
+          params: {
+            start_keyword: relationStartEl.value || '',
+            end_keyword: relationEndEl.value || '',
+            rel_type: relationTypeEl.value || '',
+            limit
+          }
+        };
+      }
+      if (activeTab === 'network-analysis') {
+        if ((analysisModeEl.value || 'path') === 'center') {
+          return {
+            path: '/api/analysis/center',
+            params: {
+              center_name: analysisCenterEl.value || '',
+              max_hops: Number(expandHopsEl.value || 1),
+              rel_types: analysisRelTypesEl.value || '',
+              limit
+            }
+          };
+        }
+        return {
+          path: '/api/analysis/path',
+          params: {
+            start_keyword: analysisStartEl.value || '',
+            end_keyword: analysisEndEl.value || '',
+            max_hops: Number(expandHopsEl.value || 1),
+            rel_types: analysisRelTypesEl.value || '',
+            mode: pathModeEl.value || 'shortest',
+            limit
+          }
+        };
+      }
+      return {
+        path: '/api/type-search',
+        params: {
+          start_category: typeStartCategoryEl.value || '',
+          end_category: typeEndCategoryEl.value || '',
+          rel_type: typeRelTypeEl.value || '',
+          start_keyword: typeStartKeywordEl.value || '',
+          end_keyword: typeEndKeywordEl.value || '',
+          limit
+        }
+      };
+    }
+
+    async function runQuery() {
+      const q = currentQuery();
+      setStatus('查询中...');
+      try {
+        const data = await callApi(q.path, q.params);
+        nodesDS.clear();
+        edgesDS.clear();
+        rawNodeMap.clear();
+        rawEdgeMap.clear();
+        mergeGraph(data.graph);
+        network.fit({ animation: true });
+        setStatus(
+          `OK\nqueryType=${data.queryType}\nrowCount=${data.meta.rowCount}\nnodeCount=${data.meta.nodeCount}\nedgeCount=${data.meta.edgeCount}`
+        );
+      } catch (e) {
+        setStatus(`ERROR: ${e.message}`);
+      }
+    }
+
+    async function expandSelected() {
+      if (!selectedNodeId) {
+        setStatus('请先点击图中一个节点。');
+        return;
+      }
+      setStatus(`展开节点 ${selectedNodeId} 中...`);
+      try {
+        const data = await callApi('/api/neighborhood-expand', {
+          entity_id: selectedNodeId,
+          max_hops: Number(expandHopsEl.value || 1),
+          rel_types: overviewRelTypesEl.value || '',
+          limit: Number(limitEl.value || 120)
+        });
+        mergeGraph(data.graph);
+        network.fit({ animation: true });
+        setStatus(
+          `扩展完成\nrowCount=${data.meta.rowCount}\nnodeCount=${data.meta.nodeCount}\nedgeCount=${data.meta.edgeCount}`
+        );
+      } catch (e) {
+        setStatus(`ERROR: ${e.message}`);
+      }
+    }
+
+    function bindTabs() {
+      const panelMap = {
+        'graph-overview': document.getElementById('panel-overview'),
+        'entity-search': document.getElementById('panel-entity'),
+        'relation-search': document.getElementById('panel-relation'),
+        'type-search': document.getElementById('panel-type'),
+        'network-analysis': document.getElementById('panel-network')
+      };
+      queryTabs.forEach(btn => {
+        btn.addEventListener('click', () => {
+          queryTabs.forEach(x => x.classList.remove('active'));
+          btn.classList.add('active');
+          activeTab = btn.dataset.tab;
+          Object.entries(panelMap).forEach(([k, v]) => {
+            v.classList.toggle('hidden', k !== activeTab);
+          });
+          setStatus(`当前模式：${btn.textContent}`);
+        });
+      });
+    }
+
+    function renderStatList(targetId, rows, fieldName) {
+      const el = document.getElementById(targetId);
+      if (!rows.length) {
+        el.innerHTML = '<div class="list-item"><span>无数据</span></div>';
+        return;
+      }
+      el.innerHTML = rows.map(r => {
+        const name = r[fieldName];
+        const count = r.count;
+        return `<div class="list-item" data-name="${name}"><span>${name}</span><span>${count}</span></div>`;
+      }).join('');
+    }
+
+    async function loadStats() {
+      try {
+        const [e, r] = await Promise.all([
+          callApi('/api/entity-types', {}),
+          callApi('/api/relation-types', {})
+        ]);
+        const entityRows = (e.rows || []).filter(x => (x.category || '') !== '根节点');
+        const relationRows = (r.rows || []).filter(x => (x.relType || '') !== '根节点');
+
+        renderStatList('entityTypeList', entityRows, 'category');
+        renderStatList('relationTypeList', relationRows, 'relType');
+
+        document.getElementById('entityTypeChips').innerHTML = entityRows.slice(0, 8).map(x => `<span class="chip" data-name="${x.category}">${x.category}</span>`).join('');
+        document.getElementById('relationTypeChips').innerHTML = relationRows.slice(0, 8).map(x => `<span class="chip" data-name="${x.relType}">${x.relType}</span>`).join('');
+
+        document.querySelectorAll('#entityTypeList .list-item').forEach(item => {
+          item.addEventListener('click', () => {
+            typeStartCategoryEl.value = item.dataset.name || '';
+            entityCategoryEl.value = item.dataset.name || '';
+            activeTab = 'type-search';
+            queryTabs.forEach(x => x.classList.remove('active'));
+            document.querySelector('.tab-btn[data-tab="type-search"]').classList.add('active');
+            document.getElementById('panel-overview').classList.add('hidden');
+            document.getElementById('panel-entity').classList.add('hidden');
+            document.getElementById('panel-relation').classList.add('hidden');
+            document.getElementById('panel-type').classList.remove('hidden');
+            document.getElementById('panel-network').classList.add('hidden');
+            setStatus(`已选择实体类型: ${typeStartCategoryEl.value}`);
+          });
+        });
+        document.querySelectorAll('#relationTypeList .list-item').forEach(item => {
+          item.addEventListener('click', () => {
+            relationTypeEl.value = item.dataset.name || '';
+            typeRelTypeEl.value = item.dataset.name || '';
+            setStatus(`已选择关系类型: ${relationTypeEl.value}`);
+          });
+        });
+        document.querySelectorAll('#entityTypeChips .chip').forEach(chip => {
+          chip.addEventListener('click', () => {
+            entityCategoryEl.value = chip.dataset.name || '';
+            typeStartCategoryEl.value = chip.dataset.name || '';
+            setStatus(`快速选择实体类型: ${chip.dataset.name}`);
+          });
+        });
+        document.querySelectorAll('#relationTypeChips .chip').forEach(chip => {
+          chip.addEventListener('click', () => {
+            relationTypeEl.value = chip.dataset.name || '';
+            typeRelTypeEl.value = chip.dataset.name || '';
+            overviewRelTypesEl.value = chip.dataset.name || '';
+            setStatus(`快速选择关系类型: ${chip.dataset.name}`);
+          });
+        });
+      } catch (e) {
+        setStatus(`加载统计失败: ${e.message}`);
+      }
+    }
+
+    network.on('selectNode', params => {
+      selectedNodeId = params.nodes?.[0] || '';
+      const n = rawNodeMap.get(selectedNodeId);
+      if (n) {
+        updateDetail('节点', n.id, n.name, n.category || '-', '可点击“按选中节点展开”');
+      }
+    });
+
+    network.on('selectEdge', params => {
+      const eid = params.edges?.[0];
+      const e = rawEdgeMap.get(eid);
+      if (e) {
+        updateDetail('关系', `${e.source} -> ${e.target}`, e.type, '-', `weight=${e.weight || 1}`);
+      }
+    });
+
+    document.getElementById('runBtn').addEventListener('click', runQuery);
+    document.getElementById('expandBtn').addEventListener('click', expandSelected);
+    document.getElementById('fitBtn').addEventListener('click', () => network.fit({ animation: true }));
+    document.getElementById('clearBtn').addEventListener('click', clearGraph);
+
+    bindTabs();
+    loadStats();
+    runQuery();
+  </script>
+</body>
+</html>

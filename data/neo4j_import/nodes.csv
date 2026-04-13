@@ -1,0 +1,234 @@
+entityId,name,category,desc
+comorbidity:创伤后应激障碍,创伤后应激障碍,并发症,
+comorbidity:广泛性焦虑障碍,广泛性焦虑障碍,并发症,
+comorbidity:强迫症,强迫症,并发症,
+comorbidity:心血管疾病,心血管疾病,并发症,
+comorbidity:甲状腺功能减退,甲状腺功能减退,并发症,
+comorbidity:神经性厌食,神经性厌食,并发症,
+comorbidity:神经性贪食,神经性贪食,并发症,
+comorbidity:糖尿病,糖尿病,并发症,
+comorbidity:脑卒中后抑郁,脑卒中后抑郁,并发症,
+comorbidity:边缘型人格障碍,边缘型人格障碍,并发症,
+comorbidity:进食障碍,进食障碍,并发症,
+disorder:产后抑郁症,产后抑郁症,疾病,"产后抑郁症（英語：postpartum depression, PPD），是和嬰兒出生有關的情感障礙，早期認為只發生在婦女，後來發現男性或女性都可能會有此症狀"
+disorder:双相情感障碍,双相情感障碍,疾病,双相情感障碍相关疾病信息，待后续语料扩充后补全。
+disorder:双相障碍,双相障碍,疾病,双相障碍（以前被称为躁狂抑郁症）的特点是抑郁相与躁狂相（或表现为轻度躁狂）交替出现
+disorder:季节性情感障碍,季节性情感障碍,疾病,季节性情感障碍相关疾病信息，待后续语料扩充后补全。
+disorder:心境障碍,心境障碍,疾病,恶劣心境障碍（dysthymic disorder，台湾译神經官能性憂鬱障礙）是以持续性的抑郁心境（2年或2年以上）为特征的一种抑郁障碍
+disorder:恶劣心境,恶劣心境,疾病,恶劣心境障碍（dysthymic disorder，台湾译神經官能性憂鬱障礙）是以持续性的抑郁心境（2年或2年以上）为特征的一种抑郁障碍
+disorder:抑郁症,抑郁症,疾病,抑郁症（台湾作忧郁症）一般指以抑郁为特点的精神障礙：  心境障礙（mood disorder）：以心境低落为特征的一类精神障碍，包括重性抑郁障碍、恶劣心境障碍等
+disorder:抑郁障碍,抑郁障碍,疾病,重要事实 - 抑郁症是一种常见的精神障碍
+disorder:持续性抑郁障碍,持续性抑郁障碍,疾病,持续性抑郁障碍相关疾病信息，待后续语料扩充后补全。
+disorder:经前焦虑障碍,经前焦虑障碍,疾病,经前焦虑障碍相关疾病信息，待后续语料扩充后补全。
+disorder:重性抑郁障碍,重性抑郁障碍,疾病,"重性抑郁障碍（major depressive disorder, MDD，台湾译嚴重憂鬱疾患），又译重度抑郁症（简称重鬱症），也译抑郁症，是一種精神疾患，特徵為超過兩周的大多數時間都抑郁不已"
+disorder:难治性抑郁症,难治性抑郁症,疾病,难治性抑郁症相关疾病信息，待后续语料扩充后补全。
+doc:pdf_local_zh:pdf_00b423af94360af0,抑郁症中西医结合诊疗专家共识_过伟峰,疾病,中国中西医结合杂志 ２ ０ ２ ０年２月 第４ ０卷 第２期 Ｃ ４ １ · 通 讯作 者 ：过 伟 峰，Ｔ 长玉 ，Ｔ ·专 家共识 · 抑郁症中西医结合诊疗专家共识 中国中西医结合学会 神经科专业委员会 １　前 言 抑郁症 （ｍ 由 各 种原因引起的以心情低落为主要症状的一 种 疾 病
+doc:pdf_local_zh:pdf_08f0cfef23d646e4,抑郁症相关发病机制研究进展_尹一淑,疾病,分子生物医学 抑郁症相关发病机制研究进展 尹一淑 1，2，刘军莲 3，王佳平 3，朱元兵 1，2，李勇枝 3，卢卫红 1，2 ( 1．哈尔滨工业大学化工与化学学院，哈尔滨150000
+doc:pdf_local_zh:pdf_1981827e2fd90309,中药复方治疗抑郁症的临床研究_徐春燕,治疗方法,
+doc:pdf_local_zh:pdf_25e84ecc3f5a8df7,抑郁症的发病机制和中西医治疗进展_徐睿,治疗方法,
+doc:pdf_local_zh:pdf_2a5d65dc9059294e,人类肠道微生物群落菌群多样性变化与抑郁症的相关性研究_蒋海寅,疾病,― 挪 一 ― ■ — — 一 学 号 ： 博 士 学 位 论 文 博 士 号 中 文 论 文 题 目 英 文 论 文 题 目 人 类 肠 道 微 生 物 群 落 菌 群 多 样 性 变 化 与 抑 郁 症 的 相 关 性 研 究 单 位 代 码 论 文 作 者 签 名 ： 指 导 教 师 签 名 ： 论 文 评 阅 人 隐 名 评 阅 评 阅 人 隐 名 
+doc:pdf_local_zh:pdf_2bb7b087aff5a3db,抑郁症治疗研究新进展_瞿伟,治疗方法,
+doc:pdf_local_zh:pdf_2d9e090b4b727308,抑郁症发病机制研究进展_王睿,疾病,综 述 抑郁症发病机制研究进展 王 睿 综述，黄树 明审校 ［摘要］ 抑郁症因其病因不清 、致病 因素复杂、发病机制不详 ，一直是神经科学领域的一个难题
+doc:pdf_local_zh:pdf_42aeb509e9b24073,贝克抑郁量表第2版中文版在抑郁症患者中的信效度_王振,检查方法,
+doc:pdf_local_zh:pdf_4a97c5101635c392,社交媒体平台抑郁群体的社会支持寻求研究——基于对微博“抑郁症超话”的考察_晏青,疾病,一 、 问 题 的 提 出 社交媒体 重 塑 了 我 们 的生 活 体 验 ， 构建 出 新的社会 关 系 ， 给 传 统 社会支持 带 来 新 机 遇 [ 1]
+doc:pdf_local_zh:pdf_4d0f141c722bfd88,抑郁症的发病机制与治疗进展_杨敏,治疗方法,
+doc:pdf_local_zh:pdf_600f6564aaac439b,“抑郁症如何产生”的社会学分析_基于新自由主义全球化的视角_萧易忻,疾病,社会 ２０１６·２ ＣＪＳ 第３６卷 “抑郁症如何产生”的社会学 分析：基于新自由主义 全球化的视角 萧易忻 ＊作者：萧易忻　华东理工大学社会工作系（Ａｕｔｈｏｒ：Ｈｓｉａｏ　Ｉ－Ｈｓｉｎ，Ｄｅｐａｒｔｍｅｎｔ　ｏｆ　Ｓｏｃｉａｌ ＊＊本文受国家社科基金项目（１５ＢＳＨ０５３）资助
+doc:pdf_local_zh:pdf_66d3f5b4b7360513,抑郁症病因学和治疗学的研究进展_杨潇,治疗方法,
+doc:pdf_local_zh:pdf_6916605947d81002,抑郁症的治疗研究进展_刘佳莉,治疗方法,
+doc:pdf_local_zh:pdf_8270f9ca23445d57,汉密尔顿抑郁及焦虑量表与正性负性情绪量表的相关性研究_侍成栋,检查方法,
+doc:pdf_local_zh:pdf_8500c52ebb03f87c,抑郁自评量表和贝克抑郁量表区分抑郁症严重程度的准确度_袁刚,检查方法,
+doc:pdf_local_zh:pdf_8a339399744b0e02,中医药治疗抑郁症的研究进展_王旭东,治疗方法,
+doc:pdf_local_zh:pdf_9d2b5b4d604c0d2c,青少年抑郁症状研究进展_徐伏莲,发病人群,
+doc:pdf_local_zh:pdf_df4b418b85efaa64,孕产妇产后抑郁相关的心理健康素养干预方案的构建研究_黄维健,治疗方法,
+doc:pdf_local_zh:pdf_eef69923a839508f,抑郁症的发病机制及抗抑郁药物的研究进展_高贵元,治疗方法,
+doc:pdf_local_zh:pdf_f84f164d58cd998b,抑郁症发生机制研究进展_奚耕思,疾病,第３９卷　第６期 陕西师范大学学报（自然科学版） ２０１１年１１月 文章编号：１６７２－４２９１（２０１１）０６－００６４－０８ 收稿日期：２０１１－０１－１８ 基金项目：陕西省精品课程建设项目（１０００２３）． 作者简介：奚耕思，女，教授，博士研究生导师，主要从事动物的生殖与发育研究．Ｅ－ｍａｉｌ：ｘｉｇｅｎｇｓｉ＠ｓｎｎｕ．ｅｄｕ．ｃｎ． 抑郁症发生机制
+doc:web:560d0451d2ef1092,抑郁症 - 精神健康障碍 - 《默沙东诊疗手册大众版》,疾病,抑郁症是一种悲伤、空虚或易怒的感觉，当其强度足以干扰功能时，会变成一种疾病
+doc:web:60804a2a180e8289,自杀行为 - 精神健康障碍 - 《默沙东诊疗手册大众版》,疾病,自杀是由故意的致死性自残而造成的死亡
+doc:web:b6d5db0b66109f06,抑郁障碍 - 精神疾病 - MSD诊疗手册专业版,疾病,抑郁障碍的特征是悲伤情绪严重或持续到影响功能，且常伴随对活动的兴趣减退或愉悦感缺失
+doc:web:c40fde1a19aaa7ec,双相障碍 - 精神健康障碍 - 《默沙东诊疗手册大众版》,疾病,双相障碍（以前被称为躁狂抑郁症）的特点是抑郁相与躁狂相（或表现为轻度躁狂）交替出现
+doc:web:c426630135d60485,抑郁障碍（抑郁症）,疾病,重要事实 - 抑郁症是一种常见的精神障碍
+doc:zh.wikipedia:1071608,ICD-10 第五章：精神和行为障碍,疾病,ICD-10 第五章：精神和行为障碍（英語：ICD-10 Chapter V: Mental and behavioural disorders#(F10–F19) Mental and behavioural disorders），为世界卫生组织发布的、ICD-10规定的已发现的各类精神和行为障碍
+doc:zh.wikipedia:1093870,恶劣心境障碍,疾病,恶劣心境障碍（dysthymic disorder，台湾译神經官能性憂鬱障礙）是以持续性的抑郁心境（2年或2年以上）为特征的一种抑郁障碍
+doc:zh.wikipedia:1104806,非典型抑郁症,疾病,非典型抑郁症（Atypical Depression）屬於重度抑郁症與憂鬱症的亞型
+doc:zh.wikipedia:1117928,广泛性焦虑症,疾病,广泛性焦虑症、又称广泛性焦虑障碍（generalized anxiety disorder，台湾译廣泛性焦慮症，世卫组织称“广泛性焦虑障碍”），是经常为小事而感到持续焦虑的状态，这种焦虑与周围任何特定的情景都没有关系，而一般是由过度的担忧引起
+doc:zh.wikipedia:1161536,环性心境障碍,疾病,环性心境障碍（cyclothymia，台湾作循環性情感疾患），是情感障礙之一、双相障碍的一種形式
+doc:zh.wikipedia:1161715,心境障礙,疾病,心境障礙（mood disorder），是由多種原因引起顯著而持久心境或情感改變（障碍或紊乱）為主要臨床特徵，可伴有相應思維和行為改變的一組疾病
+doc:zh.wikipedia:1164864,分裂样人格障碍,疾病,分裂样人格障碍（schizoid personality disorder
+doc:zh.wikipedia:1165850,美国心理治疗期刊,治疗方法,
+doc:zh.wikipedia:1194657,精神障碍辩护,疾病,精神障碍防御（英語：Insanity defense）是指刑事訴訟中的被告以精神障碍作为辩护理由
+doc:zh.wikipedia:1195621,X染色体连锁精神发育迟滞,疾病,X染色体连锁精神发育迟滞（X-Linked mental retardation），是指与X染色体相关的智能障碍
+doc:zh.wikipedia:1205899,妄想型精神分裂症,疾病,妄想型精神分裂症（英文：Paranoid schizophrenia），又称偏执型精神分裂症，曾是精神分裂症的一个亚属
+doc:zh.wikipedia:1206273,分裂情感障碍,疾病,分裂情感障碍（schizoaffective disorder），台湾译情感思覺失調症，中国大陆译分裂情感性障碍，为一组分裂性和情感性症状同时存在并突出，但不能归类于某一类的（分裂性或情感性）精神障碍
+doc:zh.wikipedia:1206279,二联性精神病,疾病,二联性精神病（法語：Folie à deux），意思是“二人共享的瘋狂”: 形容一個有精神病症狀的人，將妄想的信念傳送到另一個人
+doc:zh.wikipedia:1209936,抽动障碍,疾病,抽动障碍（tic disorders，TD）又称抽动症，为一种有遗传倾向而於兒童時期發病的复杂慢性神经精神障碍
+doc:zh.wikipedia:1224807,分离性障碍,疾病,分离性障碍（dissociative disorders，DDs，台湾称解离症）是一组心理障碍，其特征为“意识、记忆、身份、情绪、感知、身体知觉、运动控制及行为等方面的整合发生重大中断或破碎”
+doc:zh.wikipedia:1304301,品行障碍,疾病,品行障碍（conduct disorder），世卫组织称反社会品行障碍（conduct-dissocial disorder），中国大陆又译去社会品行障碍，台湾又译行為規範障礙症，是指在青少年阶段的患者出现反复、持续的攻击性、反社会性、对立违抗性的行为障碍
+doc:zh.wikipedia:133382,抗精神病药,治疗方法,
+doc:zh.wikipedia:1384354,精神健康急救,疾病,精神健康急救概念源自澳洲，由澳洲國立大學精神研究中心的兩位專家貝蒂·基奇納及安東尼·喬姆發展及推廣，其理念與一般急救相似，目的是受精神困擾者在得到正式治療前，提供相關的支援行動
+doc:zh.wikipedia:171801,失眠,疾病,失眠（英語：insomnia）是持续出现睡眠启动困难、睡眠维持困难、睡眠品质下降，并引发日间功能障碍的一种睡眠障碍
+doc:zh.wikipedia:179168,焦虑症,疾病,焦虑障碍（英語：anxiety disorder，台湾作焦虑症），ICD-11全称作焦虑或恐惧相关性障碍（anxiety or fear-related disorders），是明顯感覺焦慮和恐懼感的一类精神障碍
+doc:zh.wikipedia:180038,思维障碍,疾病,思维障碍（thought disorder，台湾译思想障碍）是言语或思维出现紊乱的一种精神病理状态，多见于思覺失調症等精神障碍
+doc:zh.wikipedia:2998684,忧郁型抑郁障碍,疾病,忧郁型抑郁障碍，表现为患者对绝大多数或者所有活动失去兴趣，对于愉快的刺激失去反应，抑郁心境且比丧恸或失去亲人更严重，在早上情况更差，早醒，精神运动性阻滞，体重迅速降低（注意与神经性厌食症区分）或者过度的罪恶感
+doc:zh.wikipedia:3342943,强迫型人格障碍,疾病,强迫型人格障碍（obsessive–compulsive personality disorder
+doc:zh.wikipedia:348518,精神病 (症状),疾病,精神病（psychosis，香港译思覺失調）全称精神病性症状，是以不能区分真实与虚幻为特征的一类严重精神症状，主要出现在以精神分裂症为代表的精神病性障碍病程中
+doc:zh.wikipedia:377927,精神药物,治疗方法,
+doc:zh.wikipedia:399140,精神病学,疾病,精神醫學（英語：Psychiatry）是一門關於心智及精神疾病的治療與預防的醫學專科
+doc:zh.wikipedia:4136218,SSRI后的性功能障碍,疾病,"SSRIs后的性功能障碍（英文：Post-SSRIs sexual dysfunction, PSSD） 是对于先前使用选择性5-羟色胺再吸收抑制剂（SSRIs）类抗抑郁药后引起的所报告的医源性性功能障碍的称呼"
+doc:zh.wikipedia:414347,进食障碍,疾病,进食障碍（英語：Eating Disorder，或稱飲食失調症），ICD-11全称作喂食或进食障碍（feeding or eating disorders），是一类精神障碍，它指的是會影響當事人的生理與心理的異常進食習慣
+doc:zh.wikipedia:43477,精神分裂症,疾病,精神分裂症（schizophrenia，台湾称思覺失調症）是一種常见的重性精神障碍，属精神病性障碍大类
+doc:zh.wikipedia:464445,季节性抑郁症,疾病,季节性抑郁症（英語：Seasonal Affective Disorder，縮寫SAD）也叫做“冬季忧郁症”（英語：Winter depression），是一种情緒障礙亞型
+doc:zh.wikipedia:465832,表演型人格障碍,疾病,"表演型人格障碍，简称表演型人格（histrionic personality disorder, HPD，台湾译做作型人格疾患）或稱表演型人格、存在型人格，是以行为戏剧化为主要特点的一种人格障礙"
+doc:zh.wikipedia:4818,精神分析学,疾病,精神分析学（英語：Psychoanalysis）是19世纪末期由奥地利的西格蒙德·弗洛伊德創立的一门学科
+doc:zh.wikipedia:485044,反社会型人格障碍,疾病,反社会型人格障碍（antisocial personality disorder，ASPD，台湾译反社會型人格障礙症），略称反社会型人格，又称逆社会型人格障碍、社会变态、心理变态，是以频繁违反社会行为规范、藐视乃至侵犯他人权利为主要特征的一種人格障碍
+doc:zh.wikipedia:486093,精神障碍,疾病,精神障碍（mental disorder）又常稱心理障碍、精神疾病、心理疾病等，是以精神症状为主要病症的一类疾病的总称，即各种因素作用下的心理功能失调而造成的感知、思维、情感、行为、意志等精神活动的紊乱或异常，且可导致明显的心理痛苦或者社会适应等功能损害
+doc:zh.wikipedia:517594,分裂型人格障碍,疾病,分裂型人格障碍，简称分裂型人格（schizotypal personality disorder，台湾译思覺失調人格障礙症），既被视作一種人格障礙，又被视作精神分裂症谱系的一种精神病性障碍，被视作后者时常称分裂型障碍（schizotypal disorder，台湾译思觉失调障碍症）
+doc:zh.wikipedia:529786,睡眠障碍,疾病,睡眠障碍或睡眠病是一种个人睡眠模式的医学障碍
+doc:zh.wikipedia:5381523,嗅觉牵连障碍,疾病,"嗅觉牵连障碍（olfactory reference disorder），中国大陆旧译嗅觉牵涉障碍，又称嗅觉牵连综合症（olfactory reference syndrome, ORS），是一种精神障碍，属强迫相关障碍一类"
+doc:zh.wikipedia:54037,精神疾病診斷與統計手冊,疾病,《精神障碍诊断与统计手册》（Diagnostic and Statistical Manual of Mental Disorders，DSM，台湾译《精神疾病診斷與統計手冊》）由美國精神醫學學會出版，是一本在美國與其他國家中最常使用來診斷精神疾病的指導手冊，最新版本为DSM-5-TR，于2022年3月出版
+doc:zh.wikipedia:5422859,精神病院,疾病,精神病院（psychiatric hospital），又称精神专科医院，是一种专门治疗严重精神障碍的医疗机构
+doc:zh.wikipedia:542558,睡眠相位后移症候群,疾病,睡眠相位后移症候群（英語：Delayed sleep-phase syndrome、delayed sleep-phase syndrome或delayed sleep–wake phase disorder，簡稱DSPS或DSPD）是一种慢性睡眠紊乱，患者的昼夜节律（生物钟）相较于大众和社会规范的节律出现延迟
+doc:zh.wikipedia:5611209,体制心理治疗,治疗方法,
+doc:zh.wikipedia:5657560,上海市精神卫生中心,疾病,上海市精神卫生中心，即上海交通大学医学院附属精神卫生中心，俗称宛平南路600号、600号，是中国上海市唯一一座精神病学专科三级甲等医院，由上海市卫生健康委员会管理，是上海交通大学医学院的附属医院之一，主导上海全市精神卫生领域的医疗、教研、预防康复、心理咨询和学术交流等工作
+doc:zh.wikipedia:5661887,絕命精神病院2,疾病,《絕命精神病院2》（英语：Outlast 2，符號化為「OU⸸LASTII」）是由Red Barrels開發兼發行的隱蔽類生存恐怖遊戲
+doc:zh.wikipedia:5678958,精神错乱,疾病,精神错乱（insanity）是人在异常的心理或表现模式下的一组行为
+doc:zh.wikipedia:5745970,心境,疾病,在心理學中，心境（英語：mood），或稱心態、心情等，是指人類的情感狀態
+doc:zh.wikipedia:5787165,台灣兒童青少年精神醫學會,发病人群,
+doc:zh.wikipedia:5864410,移情焦点治疗,治疗方法,
+doc:zh.wikipedia:5981626,精神病,疾病,精神病（psychosis，香港译思覺失調）全称精神病性症状，是以不能区分真实与虚幻为特征的一类严重精神症状，主要出现在以精神分裂症为代表的精神病性障碍病程中
+doc:zh.wikipedia:606452,边缘型人格障碍,疾病,邊緣型人格障礙（英語：borderline personality disorder，縮寫：BPD），簡稱邊緣型人格，或稱愛恨型人格，是一種B型人格疾患，以長期不穩定的人際關係模式、扭曲的自我概念和強烈的情緒反應為主要特徵
+doc:zh.wikipedia:6286708,死亡焦虑,疾病,死亡焦虑是对自身死亡的想法而产生的焦慮，但是死亡焦虑不同于死亡恐惧症，后者是面对已死或垂死的他人而产生的恐惧
+doc:zh.wikipedia:6291473,经前焦虑症,疾病,经前焦虑症（英語：premenstrual dysphoric disorder，PMDD），也可称经前烦躁障碍（症）、经前苦恼障碍、经前烦躁症、经前期紧张症、經期前情緒障礙症、經前情緒低落疾患、經前情緒低落症、经前期烦躁障碍，是严重的经前综合症
+doc:zh.wikipedia:6569869,里程焦虑,疾病,里程焦虑（英語：Range anxiety）是指车主或驾车人认为车辆没有足够的续航以抵达其目的地，对其在路途中抛锚的担心
+doc:zh.wikipedia:6715179,精神障碍歧视,疾病,精神障碍歧视（英語：Sanism、Mentalism或Psychophobia）是指对患有精神障碍或认知障碍的个体的系统性歧视或压迫，如同种族主义一般将精神病患者同其他人区别对待，由美国律师莫丁·伯恩鲍姆、迈克尔·波林提出
+doc:zh.wikipedia:6874379,反应性依恋障碍,疾病,反应性依恋障碍（英語：Reactive attachment disorder，RAD）在临床文献中被描述为一种相对罕见的严重疾病 ，该病症可能会影响儿童
+doc:zh.wikipedia:7313417,焦虑障碍,疾病,別名重定向：这是其他名稱、筆名、綽號、同義字的重定向
+doc:zh.wikipedia:7622700,絕命精神病院實驗,疾病,《絕命精神病院實驗》（英语：The Outlast Trials）是由Red Barrels開發兼發行的隱蔽類生存恐怖遊戲，為絕命精神病院系列的第三部作品、前兩集遊戲的前傳
+doc:zh.wikipedia:8050114,988自杀防治热线,预防方法,
+doc:zh.wikipedia:8171851,非典型抗精神病藥物,疾病,非典型抗精神病藥物（atypical antipsychotics，AAP）又稱第二代抗精神病藥物（second generation antipsychotics，SGAs）、血清素-多巴胺拮抗劑（serotonin–dopamine antagonists，SDAs），是一類抗精神病藥物，主要在1970年代之後引入治療精神疾病
+doc:zh.wikipedia:8574266,抑郁型人格障碍,疾病,抑郁型人格障碍是指以抑鬱為特征的人格障礙
+doc:zh.wikipedia:8668013,戏剧治疗,治疗方法,
+doc:zh.wikipedia:8679205,中国的老年抑郁症,发病人群,
+doc:zh.wikipedia:8698723,精神病性障碍,疾病,精神病性障碍（psychotic disorders）又称精神分裂症谱系障碍（schizophrenia spectrum disorders），不致歧义时也可俗称“精神病”（psychosis），是一组以精神病性症状（这类症状也俗称“精神病”）为典型病症的精神障碍的统称，以精神分裂症为代表
+doc:zh.wikipedia:8709977,分离性焦虑障碍,疾病,分离性焦虑障碍（separation anxiety disorder），又称分离焦虑障碍，是一种焦虑障碍，其特点是对与特定依恋人物分离的明显和过度的恐惧或焦虑
+doc:zh.wikipedia:8731897,严重精神障碍,疾病,在《中华人民共和国精神卫生法》中，严重精神障碍是指“疾病症状严重，导致患者社会适应等功能严重损害、对自身健康状况或者客观现实不能完整认识，或者不能处理自身事务的精神障碍”
+doc:zh.wikipedia:8763051,抑郁发作,疾病,抑郁发作（depressive episode）是心境发作的一种类型，抑郁发作的个体表现出抑郁状态
+doc:zh.wikipedia:8913540,复发性抑郁障碍,疾病,复发性抑郁障碍（英語：recurrent depressive disorder）是一种伴有反复抑郁发作而没有任何单独的躁狂发作、轻躁狂发作或混合发作史的精神障碍
+doc:zh.wikipedia:8933982,躯体痛苦障碍,疾病,躯体痛苦障碍（英語：bodily distress disorder），又称身体不适障碍，是一种以持续存在躯体症状为特征的精神障碍
+doc:zh.wikipedia:9001083,產後精神病,疾病,產後精神病（英語：Postpartum psychosis，縮寫PPP）是分娩后不久突然出现精神病症状，通常在產後两周内發生，但最晚在四周內發生
+doc:zh.wikipedia:9050828,其他特定的分离障碍,疾病,其他特定的分离障碍（英語：Other Specified Dissociative Disorder，缩写：OSDD），ICD-11称其他特定分离性障碍，DSM-4中被归类为未另作分类的分离障碍，是指符合分离障碍诊断标准，但未完全符合任一分离障碍类别诊断标准（解离性身份障碍、解离性遗忘症和人格解体-现实解体障碍）的精神障碍
+doc:zh.wikipedia:9052916,非特指型分离障碍,疾病,未特定解离性障碍（英語：Dissociative Disorder Not Otherwise Specified，简称 DDNOS）是过去用于描述一种病理性解离状态的心理健康诊断
+doc:zh.wikipedia:9053003,未特定的分离障碍,疾病,未特定的分离障碍（英語：unspecified dissociative disorder），ICD-11称未特定的分离性障碍，是指符合分离障碍诊断标准，但未完全符合任一分离障碍类别诊断标准（解离性身份障碍、解离性遗忘症和人格解体-现实解体障碍）的精神障碍
+doc:zh.wikipedia:9116713,回避性/限制性摄食障碍,疾病,迴避 / 節制型攝食症（英語：Avoidant/restrictive food intake disorder，ARFID）是一種進食障礙，患者通常只吃很少量或特定的食物
+doc:zh.wikipedia:9312340,舞蹈治疗,治疗方法,
+doc:zh.wikipedia:9313330,中国大陆精神卫生,疾病,本条目介绍中国大陆精神卫生相关的公立事业和医疗行业的情况
+doc:zh.wikipedia:944474,赌博障碍,疾病,赌博障碍（gambling disorder）或称为賭博成癮症、問題賭博，是一種持續需要賭博的心理，儘管患者明知其負面危害，又或希望停止
+doc:zh.wikipedia:948615,女性性功能障碍,发病人群,
+drug:吗氯贝胺,吗氯贝胺,治疗方法,
+drug:多塞平,多塞平,治疗方法,
+drug:安非他酮,安非他酮,治疗方法,
+drug:帕罗西汀,帕罗西汀,治疗方法,
+drug:度洛西汀,度洛西汀,治疗方法,
+drug:文拉法辛,文拉法辛,治疗方法,
+drug:曲唑酮,曲唑酮,治疗方法,
+drug:氟伏沙明,氟伏沙明,治疗方法,
+drug:氟西汀,氟西汀,治疗方法,
+drug:氯米帕明,氯米帕明,治疗方法,
+drug:氯胺酮,氯胺酮,治疗方法,
+drug:瑞波西汀,瑞波西汀,治疗方法,
+drug:米氮平,米氮平,治疗方法,
+drug:舍曲林,舍曲林,治疗方法,
+drug:艾司氯胺酮,艾司氯胺酮,治疗方法,
+drug:艾司西酞普兰,艾司西酞普兰,治疗方法,
+drug:西酞普兰,西酞普兰,治疗方法,
+drug:阿戈美拉汀,阿戈美拉汀,治疗方法,
+drug:阿米替林,阿米替林,治疗方法,
+drug:马普替林,马普替林,治疗方法,
+drug_class:5-羟色胺和去甲肾上腺素再摄取抑制剂,5-羟色胺和去甲肾上腺素再摄取抑制剂,治疗方法,
+drug_class:SNRI,5-羟色胺和去甲肾上腺素再摄取抑制剂（SNRI）,治疗方法,
+drug_class:SSRI,选择性5-羟色胺再摄取抑制剂（SSRI）,治疗方法,
+drug_class:三环类抗抑郁药,三环类抗抑郁药,治疗方法,
+drug_class:光照疗法,光照疗法,治疗方法,
+drug_class:单胺氧化酶抑制剂,单胺氧化酶抑制剂,治疗方法,
+drug_class:去甲肾上腺素和特异性5-羟色胺能抗抑郁药,去甲肾上腺素和特异性5-羟色胺能抗抑郁药,治疗方法,
+drug_class:四环类抗抑郁药,四环类抗抑郁药,治疗方法,
+drug_class:抗抑郁药,抗抑郁药,治疗方法,
+drug_class:抗抑郁药物,抗抑郁药物,治疗方法,
+drug_class:改良电休克治疗,改良电休克治疗,治疗方法,
+drug_class:电休克治疗,电休克治疗,治疗方法,
+drug_class:经颅磁刺激,经颅磁刺激,治疗方法,
+drug_class:选择性5-羟色胺再摄取抑制剂,选择性5-羟色胺再摄取抑制剂,治疗方法,
+drug_class:重复经颅磁刺激,重复经颅磁刺激,治疗方法,
+drug_class:锂盐,锂盐,治疗方法,
+psychotherapy:人际心理治疗,人际心理治疗,治疗方法,
+psychotherapy:家庭治疗,家庭治疗,治疗方法,
+psychotherapy:心理咨询,心理咨询,治疗方法,
+psychotherapy:心理治疗,心理治疗,治疗方法,
+psychotherapy:支持性心理治疗,支持性心理治疗,治疗方法,
+psychotherapy:认知治疗,认知治疗,治疗方法,
+psychotherapy:认知行为疗法,认知行为疗法,治疗方法,
+psychotherapy:辩证行为疗法,辩证行为疗法,治疗方法,
+risk_and_stressor:丧亲,丧亲,病因,
+risk_and_stressor:失业,失业,病因,
+risk_and_stressor:婚姻问题,婚姻问题,病因,
+risk_and_stressor:家族史,家族史,病因,
+risk_and_stressor:忽视,忽视,病因,
+risk_and_stressor:慢性疾病,慢性疾病,病因,
+risk_and_stressor:物质滥用,物质滥用,病因,
+risk_and_stressor:睡眠不足,睡眠不足,病因,
+risk_and_stressor:社会隔离,社会隔离,病因,
+risk_and_stressor:离婚,离婚,病因,
+risk_and_stressor:童年创伤,童年创伤,病因,
+risk_and_stressor:虐待,虐待,病因,
+risk_and_stressor:遗传易感性,遗传易感性,病因,
+scale:BDI,贝克抑郁量表（BDI）,检查方法,
+scale:CES-D,流调中心抑郁量表（CES-D）,检查方法,
+scale:HAMD,汉密尔顿抑郁量表（HAMD）,检查方法,
+scale:PHQ-9,患者健康问卷（PHQ-9）,检查方法,
+scale:患者健康问卷,患者健康问卷,检查方法,
+scale:汉密尔顿抑郁量表,汉密尔顿抑郁量表,检查方法,
+scale:贝克抑郁量表,贝克抑郁量表,检查方法,
+supp:发病人群:儿童,儿童,发病人群,
+supp:发病人群:大学生,大学生,发病人群,
+supp:发病人群:女性,女性,发病人群,
+supp:发病人群:孕产妇,孕产妇,发病人群,
+supp:发病人群:慢性病患者,慢性病患者,发病人群,
+supp:发病人群:男性,男性,发病人群,
+supp:发病人群:老年人,老年人,发病人群,
+supp:发病人群:青少年,青少年,发病人群,
+supp:护理方法:健康教育,健康教育,护理方法,
+supp:预防方法:压力管理,压力管理,预防方法,
+supp:预防方法:社会支持,社会支持,预防方法,
+symptom:体重减轻,体重减轻,症状,
+symptom:体重增加,体重增加,症状,
+symptom:兴趣减退,兴趣减退,症状,
+symptom:内疚,内疚,症状,
+symptom:嗜睡,嗜睡,症状,
+symptom:坐立不安,坐立不安,症状,
+symptom:失眠,失眠,症状,
+symptom:头痛,头痛,症状,
+symptom:心慌,心慌,症状,
+symptom:快感缺失,快感缺失,症状,
+symptom:情绪低落,情绪低落,症状,
+symptom:惊恐,惊恐,症状,
+symptom:无价值感,无价值感,症状,
+symptom:早醒,早醒,症状,
+symptom:易激惹,易激惹,症状,
+symptom:晨重暮轻,晨重暮轻,症状,
+symptom:注意力不集中,注意力不集中,症状,
+symptom:焦虑,焦虑,症状,
+symptom:疲乏,疲乏,症状,
+symptom:疲劳,疲劳,症状,
+symptom:疼痛,疼痛,症状,
+symptom:睡眠障碍,睡眠障碍,症状,
+symptom:精力不足,精力不足,症状,
+symptom:精神运动性激越,精神运动性激越,症状,
+symptom:精神运动性迟滞,精神运动性迟滞,症状,
+symptom:绝望感,绝望感,症状,
+symptom:胃肠不适,胃肠不适,症状,
+symptom:自伤,自伤,症状,
+symptom:自杀意念,自杀意念,症状,
+symptom:自杀未遂,自杀未遂,症状,
+symptom:自杀计划,自杀计划,症状,
+symptom:躯体不适,躯体不适,症状,
+symptom:食欲减退,食欲减退,症状,
+symptom:食欲增加,食欲增加,症状,
